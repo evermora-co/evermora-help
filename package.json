@@ -1,0 +1,21 @@
+{
+  "name": "@evermora-co/help",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "oxlint",
+    "test": "node --test test/*.test.mjs",
+    "check": "npm run lint && npm test && npm run build",
+    "deploy": "npm run check && wrangler deploy"
+  },
+  "devDependencies": {
+    "oxlint": "^1.75.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.2.0",
+    "wrangler": "^4.121.0"
+  }
+}
