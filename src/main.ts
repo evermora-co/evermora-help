@@ -86,11 +86,26 @@ root.innerHTML = `
           viewBox="0 0 180 250"
           aria-hidden="true"
         >
-          <path d="M91 250c1-80 4-145 38-214" />
-          <path d="M102 180c-31-13-51-35-60-65 32 3 52 24 60 65Z" />
-          <path d="M109 143c28-10 47-28 57-55-30 1-49 20-57 55Z" />
-          <path d="M116 103c-17-23-21-47-13-72 23 18 27 42 13 72Z" />
-          <path d="M126 70c18-9 31-23 38-42-21 1-34 15-38 42Z" />
+          <path
+            class="botanical-stem"
+            d="M91 250c1-80 4-145 38-214"
+          />
+          <path
+            class="botanical-leaf"
+            d="M102 180c-31-13-51-35-60-65 32 3 52 24 60 65Z"
+          />
+          <path
+            class="botanical-leaf"
+            d="M109 143c28-10 47-28 57-55-30 1-49 20-57 55Z"
+          />
+          <path
+            class="botanical-leaf"
+            d="M116 103c-17-23-21-47-13-72 23 18 27 42 13 72Z"
+          />
+          <path
+            class="botanical-leaf"
+            d="M126 70c18-9 31-23 38-42-21 1-34 15-38 42Z"
+          />
         </svg>
       </section>
 

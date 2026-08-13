@@ -150,12 +150,17 @@ main { flex: 1; }
   bottom: -18px;
   width: 142px;
   height: 198px;
-  fill: rgba(102, 129, 115, 0.13);
   stroke: rgba(102, 129, 115, 0.19);
   stroke-width: 2;
   stroke-linecap: round;
   stroke-linejoin: round;
   pointer-events: none;
+}
+.hero-botanical .botanical-stem {
+  fill: none;
+}
+.hero-botanical .botanical-leaf {
+  fill: rgba(102, 129, 115, 0.13);
 }
 .eyebrow {
   margin: 0 0 12px;

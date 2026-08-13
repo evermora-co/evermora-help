@@ -6,6 +6,10 @@ const source = fs.readFileSync(
   new URL("../src/main.ts", import.meta.url),
   "utf8",
 );
+const styles = fs.readFileSync(
+  new URL("../src/style.css", import.meta.url),
+  "utf8",
+);
 
 test("help center provides search and category filtering", () => {
   assert.match(
@@ -58,4 +62,17 @@ test("help center uses the text-only Evermora brand system", () => {
   assert.match(source, /<small>Help Center<\/small>/);
   assert.match(source, /class="hero-botanical"/);
   assert.doesNotMatch(source, /brand-mark/);
+});
+
+test("hero botanical keeps its open stem unfilled", () => {
+  assert.match(source, /class="botanical-stem"/);
+  assert.match(source, /class="botanical-leaf"/);
+  assert.match(
+    styles,
+    /\.hero-botanical \.botanical-stem\s*{[^}]*fill: none;/s,
+  );
+  assert.match(
+    styles,
+    /\.hero-botanical \.botanical-leaf\s*{[^}]*fill:/s,
+  );
 });
