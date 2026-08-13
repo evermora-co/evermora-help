@@ -4,8 +4,10 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
+    "content:sync": "node scripts/sync-content.mjs",
+    "content:prerender": "node scripts/prerender.mjs",
+    "dev": "npm run content:sync && vite",
+    "build": "npm run content:sync && tsc && vite build && npm run content:prerender",
     "preview": "vite preview",
     "lint": "oxlint",
     "test": "node --test test/*.test.mjs",
