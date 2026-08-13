@@ -51,3 +51,11 @@ test("support entry points repeat the sensitive-information warning", () => {
     /mailto:support@evermora\.co/,
   );
 });
+
+test("help center uses the text-only Evermora brand system", () => {
+  assert.match(source, /class="brand-word"/);
+  assert.match(source, /Evermora<sup>®<\/sup>/);
+  assert.match(source, /<small>Help Center<\/small>/);
+  assert.match(source, /class="hero-botanical"/);
+  assert.doesNotMatch(source, /brand-mark/);
+});
